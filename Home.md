@@ -1,178 +1,70 @@
 Welcome to the Robots-alphabetical list wiki!
 
 
-Accel
-Type: Humanoid
-Purpose: Hobby	
-Year: 2007
-Origin: Japan
+## **Accel by RobotBaka**  
 
-http://robot-baka.cocolog-nifty.com/lx_xlc/
-https://www.youtube.com/user/robotbaka
-https://www.youtube.com/watch?feature=player_embedded&v=57Tlbu4c0EI
-https://www.youtube.com/watch?feature=player_embedded&v=V06uUa_ugyw
+Type: Humanoid  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Purpose: Hobby  
+	
+Year: 2007  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Origin: Japan  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+website: http://robot-baka.cocolog-nifty.com/lx_xlc/  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+* https://www.youtube.com/user/robotbaka
+* https://www.youtube.com/watch?feature=player_embedded&v=57Tlbu4c0EI
+* https://www.youtube.com/watch?feature=player_embedded&v=V06uUa_ugyw
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+## **Acroban by INRIA Flowers**  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Type: Humanoid  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Purpose: Research  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Year: 2010  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Origin: France  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+website:https://flowers.inria.fr/  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+* https://www.youtube.com/watch?feature=player_embedded&v=GTplRy6S4j8
+* http://youtu.be/UC8W5X7hQOM
+* http://youtu.be/o_lCjFLJI3o
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+## **AcYut**  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Type: Humanoid  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Purpose: Soccer
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Year:   2011
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Origin: India
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+website: https://flowers.inria.fr/  
+* https://www.youtube.com/watch?feature=player_embedded&v=sr6LG6uLuT0
+* http://youtu.be/jmq_46AosYI
+* https://www.youtube.com/watch?feature=player_embedded&v=eY4IcGOQ0XE
+* http://youtu.be/0O1weKDs1G8
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+##**Adam/A1 by Malte Ahlers**  
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Type:  Upper Body
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Purpose: Research
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Year: 2012
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+Origin: Germany
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
+website: http://www.mtahlers.de/
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
 
-Type: 
-Purpose: 
-Year: 
-Origin: 
-
-Type: 
-Purpose: 
-Year: 
-Origin: 
-
-Type: 
-Purpose: 
-Year: 
-Origin: 
-
-Type: 
-Purpose: 
-Year: 
-Origin: 
-
-Type: 
-Purpose: 
-Year: 
-Origin: 
-
-Type: 
-Purpose: 
-Year: 
-Origin: 
+* http://youtu.be/FwoZ2uHIF9M
+* http://youtu.be/m_ZEolNi9c0
+* http://youtu.be/rFskgzWJEL8
