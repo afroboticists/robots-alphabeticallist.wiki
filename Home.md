@@ -68,3 +68,20 @@ website: http://www.mtahlers.de/
 * http://youtu.be/FwoZ2uHIF9M
 * http://youtu.be/m_ZEolNi9c0
 * http://youtu.be/rFskgzWJEL8
+
+##**Affetto by JST ERATO Asada Project
+Osaka U. | Kokoro Co. Ltd.**
+
+Type:  HUmanoid   
+
+Purpose: Research
+
+Year: 2011
+
+Origin: Japan
+
+website: http://www.er.ams.eng.osaka-u.ac.jp/asadalab/
+
+* http://youtu.be/3c0N82D-dt4
+* http://youtu.be/rq_ww1uAFLM
+
