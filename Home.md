@@ -85,3 +85,12 @@ website: http://www.er.ams.eng.osaka-u.ac.jp/asadalab/
 * http://youtu.be/3c0N82D-dt4
 * http://youtu.be/rq_ww1uAFLM
 
+##**iPAL by AvatarMind**
+
+Type: Humanoid
+
+Purpose: Social
+
+Year: 2014
+
+Origin: Japan, Silicon Valley
